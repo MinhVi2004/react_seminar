@@ -1,0 +1,53 @@
+.work {
+    background: linear-gradient(to left, #7784a3 0%, #dde6ed 100%);
+    padding: 70px 0;
+    border-radius: 10px;
+
+    .header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+
+        .header-title {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .header-text {
+            margin: 25px 0 20px;
+        }
+
+        .header-inputdate {
+            width: 100%;
+            max-width: 300px;
+            padding: 10px;
+            font-size: 16px;
+            font-family: Arial, sans-serif;
+            color: #403836;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            outline: none;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+    }
+
+    .abx {
+       display: flex;
+       justify-content: center;
+       margin-top: 50px;
+        .abxx {
+            font-size: 30px;
+            font-weight: bold;
+            background-color: white;
+            padding: 30px 40px;
+            text-align: center;
+            border: 1px solid rgb(203, 203, 203);
+            border-radius: 10px;
+        }
+    }
+
+
+}

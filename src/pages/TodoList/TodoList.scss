@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Itim&display=swap');
+
+:root{
+--blue-light:#b0d3ed;
+--blue-medium:#2882ccdc;
+--blue-dark: #192f7e;
+
+--pink-light:rgb(245, 220, 245);
+--pink-medium:rgb(190, 52, 205);
+--pink-dark:rgb(122, 3, 128);
+
+--light:var(--blue-light);
+--medium:var(--blue-medium);
+--dark:var(--blue-dark);
+
+}
+
+.todo-list-wrapper {
+  position: relative;
+  font-family: "Itim", cursive;
+  height: 460px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background-color: var(--light);
+  overflow: overlay;
+  *{
+    font-family: "Itim", cursive;
+  }
+}
+
+
+.App{
+  flex: 1;
+  margin: 2% 16%;
+}
+
+.TodoWrapper{
+  font-size: larger;
+  background-color: var(--medium);
+  padding: 10px 0;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+}
+
+.Todo{
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--dark);
+  margin: 10px 20%;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: wheat;
+  align-items: center;
+}
+
+h1{
+  color: wheat;
+  font-size: 50px;
+  margin: 15px 0;
+}
+
+.Todo p{
+  margin: 0;
+}
+
+.todo-input{
+  font-size: medium;
+  margin: 13px 0;
+  padding: 6px 12px;
+  width: 45%;
+  border-radius: 6px;
+  outline: none;
+  border: 2px solid;
+
+}
+
+.todo-btn{
+  font-size: medium;
+  margin: 13px 0;
+  width: 120px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background-color:var(--dark);
+  color: wheat;
+  border: 2px solid var(--dark);
+  margin-left: 5px;
+}
+
+svg{
+  margin-left: 5px;
+}
+
+.completed{
+  text-decoration: line-through;
+}
+
+/* ToggleSwitch.css */
+.custom-switch {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  margin: 5px;
+  background-color: var(--pink-dark) ; /* Màu nền mặc định */
+
+}
+
+.custom-switch.ant-switch-checked {
+  background-color: var(--blue-dark) ; /* Màu nền khi bật */
+}
+
+.custom-switch:hover {
+  background-color: var(--pink-dark) !important; /* Màu nền mặc định */
+}
+
+.custom-switch.ant-switch-checked:hover {
+  background-color: var(--blue-dark) !important; /* Màu nền khi bật */
+}
+
+.custom-switch .ant-switch-inner .ant-switch-inner-checked{
+  color: wheat !important; 
+}
+
+.custom-switch .ant-switch-inner .ant-switch-inner-unchecked{
+  color: wheat !important; 
+}
+
+.custom-switch .ant-switch-handle::before{
+  background-color: wheat !important; 
+}

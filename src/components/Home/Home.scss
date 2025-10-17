@@ -1,0 +1,15 @@
+.wrappper {
+    background-color: #dde6ed;
+    display: flex;
+    // height: 100vh;
+}
+
+.content {
+    background-color: #fff;
+    flex: 1;
+    margin: 10px;
+    border-radius: 20px;
+    padding: 0 10px;
+    display: flex;
+    flex-direction: column; 
+}

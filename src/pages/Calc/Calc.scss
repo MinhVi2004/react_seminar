@@ -1,0 +1,104 @@
+:root {
+    /* Màu sắc cho chế độ light-mode */
+    --bg-color: #edf1f4;
+    --bg-dark: #33393e;
+    --text-color: #333;
+    --input-text-color: #5166d6;
+    --container-shadow: 15px 15px 20px rgba(0, 0, 0, 0.1), -15px -15px 20px #fff;
+    --input-shadow: inset 15px 15px 20px rgba(0, 0, 0, 0.1), inset -15px -15px 20px #fff;
+    --container-shadow-dark: 15px 15px 20px rgba(0, 0, 0, 0.25), -15px -15px 20px rgba(255, 255, 255, 0.1);
+    --input-shadow-dark: inset 15px 15px 20px rgba(0, 0, 0, 0.5), inset -15px -15px 20px rgba(255, 255, 255, 0.1);
+    --toggle-bg: #555;
+    --toggle-border: #edf1f4;
+  }
+  
+  .casio-wrapper {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 550px;
+    margin: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+
+    .container1 {
+      background-color: var(--bg-color);
+      position: relative;
+      display: grid;
+      width: 400px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: var(--container-shadow);
+
+      .input {
+        position: relative;
+        grid-column: span 5;
+        width: 100%;
+        height: 100px;
+        text-align: right;
+        color: var(--input-text-color);
+        user-select: none;
+        line-height: 100px;
+        border-radius: 10px;
+        box-shadow: var(--input-shadow);
+        padding: 0 20px;
+        font-size: 30px;
+        font-weight: 600;
+        box-sizing: border-box;
+        overflow: hidden; 
+      }
+
+      .container1_result {
+        position: relative;
+        grid-column: span 5;
+        text-align: right;
+        color: #555;
+        user-select: none;
+        padding: 0 20px;
+        font-size: 24px;
+        font-weight: 600;
+        height: 30px;
+      }
+        
+      
+    }
+
+    .toggleBtn {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--toggle-bg);
+      top: 20px;
+      right: 20px;
+      cursor: pointer;
+      border: 2px solid var(--toggle-border);
+    }
+  }
+
+  .casio-wrapper.dark-mode {
+    background-color: var(--bg-dark);
+
+    .toggleBtn {
+      background-color: var(--bg-color);
+      border-color: var(--bg-dark);
+    }
+    .container1 {
+      background-color: var(--bg-dark);
+      box-shadow: var(--container-shadow-dark);
+
+    .input {
+        color: #fff;
+        background-color: var(--bg-dark);
+        box-shadow: var(--input-shadow-dark); 
+    }
+
+    .container1_result {
+      color: #b6b6b6;
+    }
+  }
+}
+
+

@@ -1,0 +1,114 @@
+// Define common variables for colors and shadow effects
+:root {
+  --button-bg-light: #edf1f4;
+  --button-text-light: #666;
+  --button-border-light: #edf1f4;
+  --button-shadow-light: 5px 5px 10px rgba(0, 0, 0, 0.1),
+                        -5px -5px 10px #fff;
+  --button-shadow-light-active: inset 5px 5px 10px rgba(0, 0, 0, 0.1),
+                               inset -5px -5px 10px #fff;
+
+  --button-bg-dark: #33393e;
+  --button-text-dark: #eee;
+  --button-border-dark: #333;
+  --button-shadow-dark: 5px 5px 10px rgba(0, 0, 0, 0.25),
+                      -5px -5px 10px rgba(255, 255, 255, 0.1);
+  --button-shadow-dark-active: inset 5px 5px 10px rgba(0, 0, 0, 0.25),
+                              inset -5px -5px 10px rgba(255, 255, 255, 0.1);
+
+  --primary-bg: #31a935;
+  --secondary-bg: #2196f3;
+  --delbutton-bg: #f44336;
+  --button-text-color: #fff;
+}
+
+.button {
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px;
+  cursor: pointer;
+  user-select: none;
+  min-width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  color: var(--button-text-light);
+  border: 2px solid var(--button-border-light);
+  box-shadow: var(--button-shadow-light);
+  
+  &:active {
+    box-shadow: var(--button-shadow-light-active);
+  }
+}
+
+.dark-mode .button {
+  background-color: var(--button-bg-dark);
+  color: var(--button-text-dark);
+  border-color: var(--button-border-dark);
+  box-shadow: var(--button-shadow-dark);
+  
+  &:active {
+    box-shadow: var(--button-shadow-dark-active);
+  }
+}
+
+/* Primary button */
+.button--primary {
+  grid-row: span 2;
+  background-color: var(--primary-bg);
+  color: var(--button-text-color);
+  
+  &:active {
+    box-shadow:  5px 5px 10px rgba(0, 0, 0, 0.1),
+    -5px -5px 10px #fff,
+    inset 5px 5px 10px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.dark-mode .button--primary {
+  background-color: var(--primary-bg);
+  &:active {
+    box-shadow: var(--button-shadow-dark-active);
+  }
+}
+
+/* Secondary button */
+.button--secondary {
+  grid-column: span 2;
+  background-color: var(--secondary-bg);
+  color: var(--button-text-color);
+  
+  &:active {
+    box-shadow:  5px 5px 10px rgba(0, 0, 0, 0.1),
+    -5px -5px 10px #fff,
+    inset 5px 5px 10px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.dark-mode .button--secondary {
+  background-color: var(--secondary-bg);
+  &:active {
+    box-shadow: var(--button-shadow-dark-active);
+  }
+}
+
+/* Delete button */
+.button--delbutton {
+  grid-column: span 2;
+  background-color: var(--delbutton-bg);
+  color: var(--button-text-color);
+  
+  &:active {
+    box-shadow:  5px 5px 10px rgba(0, 0, 0, 0.1),
+    -5px -5px 10px #fff,
+    inset 5px 5px 10px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.dark-mode .button--delbutton {
+  background-color: var(--delbutton-bg);
+  &:active {
+    box-shadow: var(--button-shadow-dark-active);
+  }
+}

@@ -1,0 +1,20 @@
+.post-detail {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    &-title{
+        color: #333
+    }
+}
+  
+.back-button {
+    color: #0073e6;
+    text-decoration: none;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+  

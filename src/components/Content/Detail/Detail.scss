@@ -1,0 +1,23 @@
+.content_detail {
+    padding: 10px 0;
+    background-color: #fff;
+    border-radius: 10px;
+    padding-left: 10px;
+    margin-top: 10px;
+
+    .content_detail_name {
+        color: #111;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .content_detail_list {
+        margin-left: 20px;
+        margin-top: 10px;
+
+        .content_detail_item {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+    }
+}

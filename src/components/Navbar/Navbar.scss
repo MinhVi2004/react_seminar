@@ -1,0 +1,38 @@
+.nav_wrapper {
+  padding: 10px;
+
+  h2 {
+    margin-bottom: 10px;
+    user-select: none;
+  }
+
+
+  .topnav {
+    overflow: hidden;
+    width: 200px;
+  
+    a {
+      display: block;          
+      color: #27374d;
+      text-align: left;
+      padding: 10px 16px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 10px;
+      margin-bottom: 5px;
+  
+      &:hover {
+        background-color: #fff;
+      }
+
+      
+    }
+
+    a.active {
+      background-color: #27374d;
+      color: white;
+    }
+  }
+}
+

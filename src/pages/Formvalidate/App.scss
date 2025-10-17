@@ -1,0 +1,104 @@
+/* Đặt nền cho trang */
+.validate-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  margin: 0;
+  background: #f0f2f5; /* Màu nền nhạt */
+  font-family: Arial, sans-serif;
+  overflow: overlay;
+  min-height: 460px;
+} 
+
+/* CSS cho form */
+.form-validation {
+  font-family: Arial, sans-serif;
+  width: 100%;
+  max-width: 400px; /* Độ rộng tối đa cho form */
+  padding: 20px;
+  background: #ffffff; /* Nền trắng cho form */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Hiệu ứng nổi lên */
+  text-align: center; /* Căn giữa nội dung trong form */
+}
+
+.form-validation h1 {
+  margin-bottom: 20px;
+  font-size: 1.5em;
+  color: #333;
+}
+
+.form-validation button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-validation button:hover {
+  background-color: #45a049;
+}
+
+
+.question{
+  margin-top: 5px;
+}
+
+
+/* Thiết lập cho các InputField bên trong */
+.input-field {
+  display: inline-block;
+  padding: 5px 10px;
+  outline: none;
+  text-align: left;
+  border-radius: 6px;
+  box-shadow: inset 0px 4px 8px rgba(0, 0, 0, 0.1), inset 0px -2px 4px rgba(255, 255, 255, 0.7);
+  border: 1px solid;
+}
+
+
+
+p.input-label {
+  color:#090202;
+  margin: 2px 0;
+}
+
+
+
+p.input-error {
+  color:red;
+  font-style: italic;
+}
+
+/* Để các thông báo lỗi màu đỏ */
+.form-validation p {
+  font-size: 0.9em;
+  margin-top: 10px;
+}
+
+.input-field input {
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.input-field input:focus {
+  border-color: #4CAF50;
+}
+
+.sign-up:hover , .login:hover{
+  color:blue;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
