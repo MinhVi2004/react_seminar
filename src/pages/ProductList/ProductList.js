@@ -12,7 +12,7 @@ const ProductList = () => {
 
   // Lấy dữ liệu từ API
   useEffect(() => {
-    axios.get("https://fakestoreapi.com/products")
+    axios.get("https://vsport.onrender.com/api/product")
       .then(response => setProducts(response.data))
       .catch(error => console.error("Error fetching data:", error));
   }, []);
@@ -51,18 +51,18 @@ const ProductList = () => {
             <div key={product.id} className="box-product">
               <div className="content-box">
                 <div className="img-box">
-                  <img src={product.image} alt={product.title} />
+                  <img src={product.images[0].url} alt={product.name} />
                 </div>
                 <div className="detail">
                   <div className="info">
-                    <h3>{product.title}</h3>
+                    <h3>{product.name}</h3>
                     <p>Giá: ${product.price}</p>
                   </div>
                   <p className="quantity">Số lượng còn lại: {quantity}</p>
                 </div>
                 <button className="View" onClick={() => openDetailPage(product)}>View</button>
-                <button className="Buy">Buy</button>
-                <button className="Add">Add</button>
+                {/* <button className="Buy">Buy</button>
+                <button className="Add">Add</button> */}
               </div>
             </div>
           );

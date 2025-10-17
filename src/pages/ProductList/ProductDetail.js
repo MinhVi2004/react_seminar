@@ -9,10 +9,10 @@ const ProductDetail = ({ product, onClose, closeIcon }) => {
         <img src={closeIcon} className="closeIcon" onClick={onClose} alt="Close icon" />
         <div className="detail_info">
           <div className="img-box">
-            <img src={product.image} alt={product.title} />
+            <img src={product.images[0].url} alt={product.name} />
           </div>
           <div className="product_detail">
-            <h3>{product.title}</h3>
+            <h3>{product.name}</h3>
             <h2>${product.price}</h2>
             <p>{product.description}</p>
             <button className="Add">Add</button>

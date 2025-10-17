@@ -31,7 +31,7 @@ const Content = () => {
     productlist: {
       topicName: "Product List",
       detailItems: [
-        "Lấy dữ liệu sản phẩm từ API public: Fake Store API.",
+        "Lấy dữ liệu sản phẩm từ API https://vsport.onrender.com/api/product.",
         "Tạo component cha hiển thị danh sách sản phẩm (tên, giá) và truyền dữ liệu qua Props đến component con để hiển thị chi tiết sản phẩm.",
       ],
       Component: ProductList,
